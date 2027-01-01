@@ -1,0 +1,36 @@
+Queestions:
+
+Identifying the attacker's IP address helps trace the source and stop further attacks.
+What is the attacker's IP addresss?
+
+To identify potential vulnerability exploitation, what version of our web server service
+is running?
+
+After identifying the verion of our web server serivce, what CVE number corresponds to the vulnerability
+the attacker exploited?
+
+
+What username and password did the attacker use to successfully authenticate to the
+TeamCity server using HTTP Basic Authentication?
+
+
+The attacker uploaded a webshell to ensure his access to the system. What is the name of the file the attacker
+uploaded?
+
+When did the attacker execute their first command via the web shell?
+
+The attacker tampered with at text file that contained the credentials of the admin user
+of the webserver. What new username and password did the attacker write in the file?
+
+Q7 showed the attacker writing false credentials into Cred.txt. Which Mitre Attack sub-technique (Data 
+Manipulation family) describes that specific file-write action?
+
+
+Immediately after gaining a shell, the attacker executed a docker command that mounted the host filesystem 
+and chrooted into it — providing full host access. What was that exact command? 
+(Do NOT include the cmd= prefix seen in the HTTP body.)
+
+
+Resources:
+
+Intro to Network Traffic Analysis - HTB Academy
